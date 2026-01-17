@@ -3,7 +3,7 @@
 This repository documents the very first bring-up steps of a **bare-metal RISC-V RV32I environment** running on **QEMU**, before any real “Hello World” output exists.
 
 The goal of this project is **not** to print text, but to prove and understand the full execution pipeline:
-assembler → linker → ELF → CPU execution — **without** relying on libc, an OS, a BIOS, or OpenSBI.
+assembler -> linker >. ELF -> CPU execution // **without** relying on libc, an OS, a BIOS, or OpenSBI.
 
 
 ## What this project does
@@ -22,6 +22,7 @@ assembler → linker → ELF → CPU execution — **without** relying on libc, 
   - real instruction execution on a virtual RISC-V CPU
 
 The CPU load observed on the host machine confirms that the code is actually executing in a bare-metal context.
+(Confirmation of this came immediately when the loop got stuck; my laptop fan automatically kicked in because the code was using 100% of the host's CPU.)
 
 
 ## What this project intentionally does NOT do (yet)
